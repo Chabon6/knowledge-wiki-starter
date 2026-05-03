@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Content extraction tools for knowledge-wiki ingest pipeline",
+  "license": "MIT",
   "scripts": {
     "extract": "node extract.mjs"
   },
