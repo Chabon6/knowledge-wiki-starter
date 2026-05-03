@@ -1,0 +1,12 @@
+{
+  "model": "claude-sonnet-4-6",
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/check-wiki-lint.sh\"",
+        "timeout": 5
+      }
+    ]
+  }
+}

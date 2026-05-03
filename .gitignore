@@ -1,0 +1,33 @@
+# Node
+node_modules/
+.tools/node_modules/
+
+# 個人 wiki 內容（fork 後使用者自己決定是否版控自己的 wiki）
+# 解註下列三行即可保留 wiki 結構但不版控內容（適合公開 fork demo）
+# raw/
+# wiki/
+# index.md
+# log.md
+# HOME.md
+
+# Personal classifications for backfill script
+.tools/backfill-classifications.json
+
+# Lint state
+.git/wiki-last-lint
+schema/lint-reports/
+
+# Obsidian
+.obsidian/workspace*.json
+.obsidian/cache
+.obsidian/graph.json
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/settings.json
+
+# Temp
+.tmp/
+*.bak

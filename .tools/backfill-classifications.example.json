@@ -1,0 +1,7 @@
+{
+  "_comment": "對應 wiki 頁面相對路徑 -> [depth, reuse_score]。複製為 backfill-classifications.json 後填入您的分類；該檔案應於 .gitignore 中排除。depth: primary | intermediate | advanced，reuse_score: high | medium | low。",
+  "concepts/example-concept.md": ["primary", "high"],
+  "concepts/example-intermediate-topic.md": ["intermediate", "medium"],
+  "entities/example-person.md": ["primary", "medium"],
+  "entities/example-organization.md": ["primary", "low"]
+}
