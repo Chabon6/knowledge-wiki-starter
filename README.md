@@ -42,7 +42,7 @@ knowledge-wiki-starter/
 ## 安裝
 
 ```bash
-git clone https://github.com/<your-account>/knowledge-wiki-starter.git my-wiki
+git clone https://github.com/Chabon6/knowledge-wiki-starter.git my-wiki
 cd my-wiki
 cd .tools && npm install && cd ..
 ```
@@ -83,7 +83,7 @@ cd .tools && npm install && cd ..
 
 ## 進階：搭配 Discord 自動攝入
 
-若要把網址貼到 Discord 自動攝入到此 wiki，搭配 [claude-discord-bridge](https://github.com/<account>/claude-discord-bridge) 使用：
+若要把網址貼到 Discord 自動攝入到此 wiki，搭配 [claude-discord-bridge](https://github.com/Chabon6/claude-discord-bridge) 使用：
 
 1. 安裝 bridge 並啟動 Discord bot
 2. 在 bridge 的 `.env` 設定：

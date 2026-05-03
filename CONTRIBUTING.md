@@ -21,7 +21,7 @@
 ## 開發流程
 
 ```bash
-git clone https://github.com/<account>/knowledge-wiki-starter.git
+git clone https://github.com/Chabon6/knowledge-wiki-starter.git
 cd knowledge-wiki-starter
 cd .tools && npm install
 ```

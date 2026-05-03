@@ -54,5 +54,5 @@
 ## 進階：自動化攝入
 
 - **Web Clipper**：瀏覽器擴充存到 `raw/articles/`，下次攝入會偵測。
-- **Discord 自動攝入**：搭配 [claude-discord-bridge](https://github.com/<account>/claude-discord-bridge)，貼網址自動攝入。
+- **Discord 自動攝入**：搭配 [claude-discord-bridge](https://github.com/Chabon6/claude-discord-bridge)，貼網址自動攝入。
 - **每小時自動研究**：bridge 的 auto-intel addon 定時針對你關注的 topic 跑 web search 並摘要到 Discord 與 wiki。
